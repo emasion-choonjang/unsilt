@@ -43,6 +43,10 @@ body{margin:0;background:#e3a73b;word-break:keep-all}*{box-sizing:border-box}a{c
 :lang(en) .pg,:lang(ja) .pg{word-break:normal}:lang(ja) .pg{word-break:auto-phrase}:lang(ja) .head,:lang(en) .head{text-wrap:balance}
 :lang(ja) .note,:lang(ja) .sub{word-break:normal;line-break:strict}@media(max-width:679px){:lang(ja) .dot{font-size:min(11px,2.7vw);letter-spacing:-.04em}}@media(min-width:1080px){:lang(en) .pg{--h:24px}}@media(min-width:1500px) and (min-height:900px){:lang(en) .pg{--h:30px}}
 
+.shots{background:#e3a73b;color:#0b3b40;display:grid;grid-template-columns:minmax(0,348px);justify-content:center;gap:28px;padding:32px 16px 48px;font-size:16px;line-height:1.55;word-break:keep-all}:lang(en) .shots,:lang(ja) .shots{word-break:normal}.shots img{display:block;width:100%;height:auto;border-radius:14px}.shots h2{margin:0;font-size:24px;line-height:1.35;text-wrap:balance}:lang(ja) .shots h2{word-break:auto-phrase}.shots p{margin:8px 0 0}.shots .small{font-size:14px}.shots .say{grid-row:1}
+@media(min-width:760px){.shots{grid-template-columns:348px 348px;column-gap:32px;align-items:start;font-size:17px}.shots .say{grid-column:1/-1}}
+@media(min-width:1180px){.shots{grid-template-columns:348px 348px minmax(0,376px);column-gap:64px;padding:40px 40px 72px}.shots .say{grid-column:3}.shots h2{font-size:26px}}
+
 </style>
 </head>
 <body>
@@ -101,6 +105,11 @@ Pods</span></button>
 </section>
 </div>
 </main>
+<section class="shots" style="font-family:'IBM Plex Sans KR','Apple SD Gothic Neo',sans-serif" aria-label="앱 화면">
+<img src="img/disk-ko.png" width="696" height="1630" loading="lazy" alt="디스크가 부족할 때의 Unsilt 화면. 17GB를 비우도록 골라 놓았다">
+<img src="img/ram-ko.png" width="696" height="1212" loading="lazy" alt="램이 부족할 때의 Unsilt 화면. 램을 가장 많이 쓰는 앱과 종료 단추가 있다">
+<div class="say"><h2>메뉴 막대의 U를 누르면 이 화면이 열립니다</h2><p>디스크가 부족하면 얼마나 비울지 끌어서 정합니다. 지우기 전에 한 번 더 묻습니다.</p><p>램이 부족하면 가장 많이 쓰는 앱이 나오고, 바로 종료할 수 있습니다.</p><p class="small">화면 속 숫자는 예시입니다.</p></div>
+</section>
 <script>
 {
 const T = {"list": [["알아서 정리", "Xcode 빌드 파일", "하루 넘게 안 쓴 파일을 지웁니다. 다음에 빌드하면 다시 생깁니다."], ["알아서 정리", "npm·bun·CocoaPods 다운로드", "30일 넘게 쓰지 않은 것만 지우고, 필요할 때 다시 받습니다."], ["알아서 정리", "브라우저 캐시", "브라우저가 꺼져 있을 때 14일 넘게 안 쓴 캐시를 비웁니다."], ["알아서 정리", "안 쓰는 브라우저", "3시간 동안 쓰지 않으면 종료하고, 램이 부족하면 30~60분 만에 종료합니다."], ["알아서 정리", "남아 있는 개발 서버", "실행한 프로그램은 없어졌는데 6시간 넘게 돌고 있는 서버를 끕니다."], ["알아서 정리 · 램이 부족할 때", "안 쓰는 시뮬레이터", "1시간 넘게 쓰지 않은 시뮬레이터를 끕니다."], ["알아서 정리 · 디스크가 부족할 때", "안 쓰는 Docker 이미지", "이미지만 지우고 컨테이너와 볼륨은 건드리지 않습니다."], ["알아서 정리 · 디스크가 부족할 때", "Android 시스템 파일", "30일 넘게 안 쓴 것을 지웁니다. 나중에 다시 받을 수 있습니다."], ["따로 켜야 정리", "멈춘 프로젝트의 설치 폴더", "14일 넘게 손대지 않은 프로젝트만 해당합니다. 다시 쓸 때 설치하면 됩니다."], ["직접 고르기", "오래된 큰 파일", "목록에서 고른 파일을 휴지통으로 옮깁니다."], ["직접 고르기", "사진·영상 압축", "고른 파일의 용량을 줄이고 원본은 휴지통에 넣습니다."], ["직접 고르기", "90일 넘게 안 연 앱", "필요 없는 앱을 고르면 휴지통으로 갑니다."]], "start": ["점 12개", "점을 눌러 보세요", "무엇을 언제 정리하는지 나옵니다."], "done": ["알아서 정리", "8가지를 스스로 정리합니다", "남은 네 가지는 따로 켜거나 직접 골라야 정리합니다."], "on": "알아서 정리 켜 보기", "refill": "다시 채우기"}, AUTO = 8;

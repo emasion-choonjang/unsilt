@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Unsilt - a menu bar app that frees disk space and memory on your Mac</title>
-<meta name="description" content="It deletes old build files and caches, and quits browsers and dev servers you’ve stopped using. Apple silicon · macOS 14+ · Korean-language app">
+<meta name="description" content="It deletes old build files and caches, and quits browsers and dev servers you’ve stopped using. Apple silicon · macOS 14 or later">
 <meta name="theme-color" content="#e3a73b">
 <meta property="og:title" content="Unsilt">
 <meta property="og:description" content="a menu bar app that frees disk space and memory on your Mac">
@@ -42,6 +42,10 @@ body{margin:0;background:#e3a73b;word-break:keep-all}*{box-sizing:border-box}a{c
 @media(min-width:680px){.lang{right:calc(50% - 328px)}}@media(min-width:1080px){.lang{right:max(32px,50% - (var(--gw) + 440px)/2 - 8px)}}@media(min-width:1500px) and (min-height:900px){.lang{right:max(32px,50% - (var(--gw) + 556px)/2 - 8px)}}
 :lang(en) .pg,:lang(ja) .pg{word-break:normal}:lang(ja) .pg{word-break:auto-phrase}:lang(ja) .head,:lang(en) .head{text-wrap:balance}
 :lang(ja) .note,:lang(ja) .sub{word-break:normal;line-break:strict}@media(max-width:679px){:lang(ja) .dot{font-size:min(11px,2.7vw);letter-spacing:-.04em}}@media(min-width:1080px){:lang(en) .pg{--h:24px}}@media(min-width:1500px) and (min-height:900px){:lang(en) .pg{--h:30px}}
+
+.shots{background:#e3a73b;color:#0b3b40;display:grid;grid-template-columns:minmax(0,348px);justify-content:center;gap:28px;padding:32px 16px 48px;font-size:16px;line-height:1.55;word-break:keep-all}:lang(en) .shots,:lang(ja) .shots{word-break:normal}.shots img{display:block;width:100%;height:auto;border-radius:14px}.shots h2{margin:0;font-size:24px;line-height:1.35;text-wrap:balance}:lang(ja) .shots h2{word-break:auto-phrase}.shots p{margin:8px 0 0}.shots .small{font-size:14px}.shots .say{grid-row:1}
+@media(min-width:760px){.shots{grid-template-columns:348px 348px;column-gap:32px;align-items:start;font-size:17px}.shots .say{grid-column:1/-1}}
+@media(min-width:1180px){.shots{grid-template-columns:348px 348px minmax(0,376px);column-gap:64px;padding:40px 40px 72px}.shots .say{grid-column:3}.shots h2{font-size:26px}}
 
 </style>
 </head>
@@ -97,11 +101,16 @@ apps</span></button>
 <section class="get" aria-label="Download">
 <p class="mac">You’ll need a Mac to install it.</p>
 <a class="dl" href="https://github.com/emasion-choonjang/unsilt/releases/latest/download/Unsilt.dmg">Download for free<svg width="22" height="26" viewBox="0 0 22 26" aria-hidden="true"><path d="M11 1v17M3 11l8 8 8-8M1 25h20" fill="none" stroke="#fff" stroke-width="3"></path></svg></a>
-<p class="note"><b style="font-weight:600">Apple silicon · macOS 14+ · Korean-language app</b><br>Move Unsilt to Applications and open it. Choose “Open” when macOS asks. A dotted U appears in your menu bar.</p>
-<p class="note">Notarized by Apple. Automatic cleanup (<span class="nw">알아서 정리</span> in the menu) is off until you turn it on. Personal files are never deleted automatically. What you clear can’t be restored. It goes online only for updates.</p>
+<p class="note"><b style="font-weight:600">Apple silicon · macOS 14 or later</b><br>Move Unsilt to Applications and open it. Choose “Open” when macOS asks. A dotted U appears in your menu bar.</p>
+<p class="note">Notarized by Apple. Automatic cleanup is off until you turn it on. Personal files are never deleted automatically. What you clear can’t be restored. It goes online only for updates.</p>
 </section>
 </div>
 </main>
+<section class="shots" style="font-family:'IBM Plex Sans',system-ui,sans-serif" aria-label="App screens">
+<img src="../img/disk-en.png" width="696" height="1664" loading="lazy" alt="Unsilt when disk space is low, set to clear 17GB">
+<img src="../img/ram-en.png" width="696" height="1212" loading="lazy" alt="Unsilt when memory is low, showing the app using the most memory and a Quit button">
+<div class="say"><h2>Click the U in the menu bar to open this</h2><p>When disk space is low, drag to choose how much to clear. It asks once more before deleting.</p><p>When memory is low, it shows the app using the most, with a button to quit it.</p><p class="small">The numbers shown are examples.</p></div>
+</section>
 <script>
 {
 const T = {"list": [["Automatic", "Xcode build files", "Deletes build files you haven’t used for a day. Xcode makes them again on the next build."], ["Automatic", "npm, bun and CocoaPods downloads", "Deletes only what’s gone unused for 30 days. It downloads again when needed."], ["Automatic", "Browser caches", "Clears caches unused for 14 days, and only while that browser is closed."], ["Automatic", "Idle browsers", "Quits a browser after 3 hours without use, or after 30 to 60 minutes when memory is short."], ["Automatic", "Leftover dev servers", "Stops servers still running 6 hours after the program that started them has gone."], ["Automatic · when memory is short", "Idle simulators", "Shuts down simulators you haven’t used for an hour."], ["Automatic · when disk space is low", "Unused Docker images", "Deletes images only. Containers and volumes are left alone."], ["Automatic · when disk space is low", "Android system images", "Deletes images unused for 30 days. You can download them again."], ["Separate switch", "Packages in idle projects", "Covers projects untouched for 14 days. Reinstall when you pick one up again."], ["You choose", "Old, large files", "Moves the files you pick from a list to the Trash."], ["You choose", "Photo and video compression", "Shrinks the files you pick and puts the originals in the Trash."], ["You choose", "Apps not opened for 90 days", "Lists them so you can move the ones you don’t need to the Trash."]], "start": ["12 dots", "Click a dot", "See what gets cleaned up, and when."], "done": ["Automatic", "Eight things take care of themselves", "The other four wait until you turn them on or pick them yourself."], "on": "Try automatic cleanup", "refill": "Fill them back in"}, AUTO = 8;
