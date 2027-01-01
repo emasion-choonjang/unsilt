@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <channel>
 <title>Unsilt</title>
 <item>
-<title>Unsilt 0.9.0</title>
-<pubDate>Tue, 29 Dec 2026 10:25:31 +0000</pubDate>
-<sparkle:version>12</sparkle:version>
-<sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+<title>Unsilt 0.10.0</title>
+<pubDate>Fri, 01 Jan 2027 05:26:36 +0000</pubDate>
+<sparkle:version>13</sparkle:version>
+<sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
 <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-<enclosure url="https://github.com/emasion-choonjang/unsilt/releases/download/v0.9.0/Unsilt.dmg" sparkle:edSignature="BdJcXprA4OtCDQgANZ1+9SoGfdJXtuk3BvgUzKUHV95GmTaN3U4jtzkO8z2Ysd2m2FdgqIJRiJUIQFrBvnV8AQ==" length="2373332" type="application/octet-stream"></enclosure>
+<enclosure url="https://github.com/emasion-choonjang/unsilt/releases/download/v0.10.0/Unsilt.dmg" sparkle:edSignature="Q2ZyYxVlZyJpEEXLUQwcuUQQ8kDBm0aNiXMDc9B7c5cfA8Rfnhtlp2Zwoy7fTFMpLlkGjGxGG+AxexkSJH8HCg==" length="2458640" type="application/octet-stream"></enclosure>
 </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AZb5uP6V6mFwY52PlcNjwdaJlttcAXCPKQtfP6CpdoDqFrgab5ITBD+j53+TLgBKT5iKTGS0Um/qaDUU85opDQ==
-length: 1026
+edSignature: XLyIwLer/60ED5AHYlc8a3TOJPhvGUqPdEKsci/UPIdpQX7JT1k9MBxtSBdHwaNE4wFfuX490EDAkvTDa8skDw==
+length: 1029
 -->
